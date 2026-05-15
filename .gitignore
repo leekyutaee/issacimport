@@ -1,0 +1,39 @@
+# Large data / generated artifact directories
+3dgrut/
+issac_sim_urdf/
+toolbox/
+*_vhacd/
+
+# Per-object pipeline output directories (created by Step 1+)
+bottle/
+spray/
+wifi/
+
+# USD / mesh / gaussian artifacts (in case any leak into repo root)
+*.usd
+*.usda
+*.usdc
+*.usdz
+*.usd.bak
+*.ply
+*.stl
+*.obj
+*.fbx
+*.glb
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Claude local
+.claude/
