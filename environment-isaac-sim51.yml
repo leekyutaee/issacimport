@@ -1,0 +1,6 @@
+name: /mnt/users/inrol/conda_envs/isaac-sim51
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+prefix: /mnt/users/inrol/conda_envs/isaac-sim51
